@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Finder — Nepal</title>
+    <!-- google font leko(Poppins) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- nav barr -->
+    <header class="site-header">
+        <div class="nav-inner container">
+            <a class="brand" href="#home">HotelFinder 🇳🇵</a>
+            <nav class="main-nav">
+                <a href="#home" class="active">Home</a>
+                <a href="#register">Register</a>
+                <a href="#about">About</a>
+                <a href="#comment">Comment</a>
+
+            </nav>
+        </div>
+    </header>
+
+    <main id="home">
+
+        <div class="container">
+
+            <h1>Hotel Finder — Nepal</h1>
+            <p class="subtitle">Type a location (city, neighborhood) and find nearby hotels.</p>
+
+            <div class="search-box">
+                <input type="text" placeholder="Enter location (e.g. Thamel, Pokhara)">
+                <button>Search</button>
+            </div>
+
+            <div class="main-layout">
+
+                <div class="left-section">
+
+                    <div class="hotels-header">
+                        <h2>Hotels</h2>
+                    </div>
+
+                    <!-- cards -->
+                    <div class="hotel-card">
+                        <img src="https://www.thamelhotel.com/images/subpackage/display/UlqS9-suite-2-disply.jpg"
+                            alt="Hotel Image">
+                        <div>
+                            <h3>Hotel Marshyangdi</h3>
+                            <p>Thamel, Kathmandu</p>
+                            <p class="rating">Rating: 4.2</p>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/97/10/b4/caption.jpg?w=1400&h=800&s=1"
+                            alt="Hotel Image">
+                        <div>
+                            <h3>Lake View Resort</h3>
+                            <p>Lakeside, Pokhara</p>
+                            <p class="rating">Rating: 4.2</p>
+                        </div>
+                    </div>
+
+                    <div class="hotel-card">
+                        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/470722111.jpg?k=af40abd7486657185bfbb521b8c8f8eec2b858aaca47749d2cce925270b9e2d4&o=&hp=1"
+                            alt="Hotel Image">
+                        <div>
+                            <h3>Hotel Earth Light Sauraha</h3>
+                            <p>Chitwan</p>
+                            <p class="rating">Rating: 4.1</p>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="right-section">
+                    <div class="map-big">
+                        <div class="sliding">
+                            <img src="https://wallpaperaccess.com/full/166204.jpg">
+                            <img
+                                src="https://www.accessibleadventure.com/uploads/2022/08/ghorepani-poon-hill-sunrise-trek-nepal-1400x500-c.jpg">
+                            <img
+                                src="https://th.bing.com/th/id/R.54394d248757d1941d8e6ff8df7c12ef?rik=8ziqshyCIYiVbg&pid=ImgRaw&r=0">
+                            <img
+                                src="https://famoustemplesofindia.com/wp-content/uploads/2023/10/Pashupatinath-Temple-1-1024x731.jpg">
+                            <img
+                                src="https://static.vecteezy.com/system/resources/previews/002/642/536/large_2x/boudha-stupa-aka-boudhanath-at-kathmandu-nepal-photo.jpg">
+                        </div>
+
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <section id="register" class="section container">
+            <h2>Register</h2>
+            <p>Create an account to save your favorite hotels and manage bookings.</p>
+            <div class="register-form">
+                <input type="text" placeholder="Full name">
+                <input type="email" placeholder="Email address">
+                <button>Register</button>
+            </div>
+        </section>
+
+        <section id="about" class="section container">
+            <h2>About</h2>
+            <p>HotelFinder is a small demo that helps travelers quickly discover hotels across Nepal — designed with
+                simple UX and clean layout.</p>
+        </section>
+
+        <!-- man ko kura lekha  -->
+        <section id="comment" class="section container">
+            <h2>Comments</h2>
+            <p>Leave feedback or a short note about your experience.</p>
+            <form class="comment-form">
+                <textarea rows="4" placeholder="Write a comment..."></textarea>
+                <button type="submit">Post comment</button>
+            </form>
+        </section>
+
+    </main>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-block about">
+                <h3>hotelfinderNp</h3>
+                <p class="muted">Find the best hotels across Nepal — simple, fast and local. We feature top picks,
+                    curated suggestions and traveler-friendly pricing.</p>
+                <p class="small">Built with ❤️ for explorers and local businesses.</p>
+            </div>
+
+            <div class="footer-block links">
+                <h4>Quick links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#register">Register</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#comment">Comments</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-block contact">
+                <h4>Contact</h4>
+                <p>Email: <a href="mailto:hello@hotelfindernp.example">hello@hotelfindernp.hf</a></p>
+                <p>Phone: <a href="tel:+977  10000001">+977 100</a></p>
+                <p>Address: Thamel, Kathmandu, Nepal</p>
+            </div>
+
+            <div class="footer-block newsletter">
+                <h4>Stay up to date</h4>
+                <p class="muted">Subscribe for travel tips, deals, and seasonal picks.</p>
+                <form id="newsletter-form" class="newsletter-form">
+                    <input type="email" placeholder="Email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+                <div class="socials">
+                    <span class="social">Twitter</span>
+                    <span class="social">Instagram</span>
+                    <span class="social">Facebook</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <div class="copyright">© <span id="year">2025</span> hotelfinderNp — Built with care in Nepal.</div>
+            <div class="legal-links"><a href="#">Privacy</a> · <a href="#">Terms</a></div>
+        </div>
+
+
+    <script src="script.js"></script>
+    </footer>
+</body>
+
+</html>
